@@ -1,0 +1,44 @@
+# Dependencies, builds and tests
+node_modules/
+.next/
+.vercel/
+out/
+dist/
+build/
+coverage/
+*.log
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+
+# Local settings and credentials
+.env*
+!/.env.example
+.npmrc
+*.key
+*.pem
+*.p12
+*.pfx
+.DS_Store
+.idea/
+.vscode/
+
+# Rendered media, screenshots and trip data
+exports/
+output/
+outputs/
+screenshots/
+/docs/*.png
+*.mp4
+*.m4v
+*.webm
+*.mov
+*.gpx
+*.geojson
+/*.json
+!/package.json
+!/package-lock.json
+!/tsconfig.json
